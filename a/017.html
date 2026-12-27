@@ -32,8 +32,8 @@
                 sec = new Date().toLocaleTimeString().slice(-2);
                 document.getElementById("deb").innerHTML = sec;
                 for (let i = 0; i < sec; i++) {
-                    let x = window.innerWidth / 2 + (window.innerHeight / 2 - 160) * Math.cos(((i*6-84)/180)*Math.PI);
-                    let y =window.innerHeight / 2 + (window.innerHeight / 2 - 160) * Math.sin(((i*6-84)/180)*Math.PI);
+                    let x = window.innerWidth / 2 + (window.innerHeight / 2 - 200) * 2 * Math.cos(((i*6-84)/180)*Math.PI);
+                    let y =window.innerHeight / 2 + (window.innerHeight / 2 - 200) * 2 * Math.sin(((i*6-84)/180)*Math.PI);
 
                     képek += `<img src="óra3.png" style="left: ${x}px; top: ${y}px;">`;
                 }
